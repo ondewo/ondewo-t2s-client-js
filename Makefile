@@ -14,8 +14,8 @@ export
 # 		Variables
 ########################################################
 
-ONDEWO_T2S_VERSION=6.7.1
-T2S_API_GIT_BRANCH=tags/6.7.0
+ONDEWO_T2S_VERSION=6.8.0
+T2S_API_GIT_BRANCH=tags/6.8.0
 ONDEWO_PROTO_COMPILER_GIT_BRANCH=tags/5.17.0
 ONDEWO_PROTO_COMPILER_DIR=ondewo-proto-compiler
 T2S_APIS_DIR=src/ondewo-t2s-api
